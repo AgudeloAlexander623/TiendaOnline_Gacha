@@ -3,10 +3,10 @@
 > **Estado:** Fase 0 — estructura y documentación base.
 > **Código:** todavía no se ha creado código de negocio.
 > **Alcance:** análisis de fraude y seguridad de la economía.
-> **Base documental:** [`Security.md`](../documentation/Software-requeriments\(SRS\)/Security.md),
-> [`Business-Rules.md`](../documentation/Software-requeriments\(SRS\)/Business-Rules.md),
-> [`Game.md`](../documentation/Software-requeriments\(SRS\)/Game.md) y
-> [`Contrato-entre-servicios.md`](../documentation/Contrato-entre-servicios.md).
+> **Base documental:** [`Security.md`](../Software-requeriments\(SRS\)/Security.md),
+> [`Business-Rules.md`](../Software-requeriments\(SRS\)/Business-Rules.md),
+> [`Game.md`](../Software-requeriments\(SRS\)/Game.md) y
+> [`Contrato-entre-servicios.md`](../Contrato-entre-servicios.md).
 
 ---
 
@@ -87,7 +87,7 @@ responsabilidades distintas:
 | [`seguridad-de-economia/docs/`](./seguridad-de-economia/docs/) | Documentos de modelo de amenazas, invariantes, anti-cheat, gacha, pagos y operación |
 | [`seguridad-de-economia/contracts/`](./seguridad-de-economia/contracts/README.md) | Contratos de eventos y evaluación de riesgo (pendientes de escribir) |
 | [`seguridad-de-economia/tests/`](./seguridad-de-economia/tests/escenarios-de-abuso.md) | Escenarios de abuso que deben cubrirse con pruebas |
-| [`../backend/services/economy-service/src/modules/security/`](../backend/services/economy-service/src/modules/security/README.md) | Estructura prevista del módulo de seguridad dentro de `economy-service` |
+| [`documentation/backend/Modulo-de-Seguridad-Economy-Service.md`](../backend/Modulo-de-Seguridad-Economy-Service.md) | Estructura prevista del módulo de seguridad dentro de `economy-service` |
 
 ---
 
@@ -103,15 +103,15 @@ responsabilidades distintas:
 | **F5** | Integridad de gacha, pagos y descuentos | ⬜ Pendiente |
 | **F6** | Endurecimiento, pruebas de abuso, CI y cierre documental | ⬜ Pendiente |
 
-> Cada fase debe actualizar la [matriz de trazabilidad](../documentation/Trazabilidad.md)
+> Cada fase debe actualizar la [matriz de trazabilidad](../Trazabilidad.md)
 > y, si cambia una decisión de arquitectura, añadir un ADR en
-> [`Decisiones.md`](../documentation/Decisiones.md).
+> [`Decisiones.md`](../Decisiones.md).
 
 ---
 
 ## 6. Decisiones abiertas
 
-1. Ubicación definitiva del servicio Python: `security/analisis-de-fraude/` o
+1. Ubicación definitiva del servicio Python: `security/analisis-de-fraude/` (código) o
    `backend/services/fraud-service/`.
 2. Política cuando `fraud-service` no responde: permitir con marca o bloquear montos
    altos.

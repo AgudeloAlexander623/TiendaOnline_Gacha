@@ -34,8 +34,6 @@ es llenarla de lógica.
 
 ```text
 frontend/
-├── documentation/           # Documentación del frontend (este documento y el índice)
-│   └── personal/             # Registro individual por desarrollador
 ├── public/                  # Archivos estáticos
 ├── src/
 │   ├── app/                  # Configuración de app
@@ -147,10 +145,10 @@ VITE_API_BASE_URL=/api/v1
 
 - **Sin código sin autorización:** la estructura y la documentación se crean; la lógica se
   escribe cuando se pide.
-- **Documentar cambios:** se registra en `documentation/` (ver
+- **Documentar cambios:** se registra en `documentation/frontend/` (ver
   [`README.md`](./README.md)).
 - **No tocar lógica del backend:** el frontend consume la API; los contratos están
-  definidos en [`documentation/API/openapi.yaml`](../../documentation/API/openapi.yaml).
+  definidos en [`documentation/API/openapi.yaml`](../API/openapi.yaml).
 - **Componentes UI puros:** sin efectos secundarios en la vista.
 - **Tipado estricto:** TypeScript en todo, sin `any` implícito.
 - **Formato automático:** `npm run format` (Prettier) y `npm run lint` (ESLint) antes de
@@ -182,7 +180,7 @@ VITE_API_BASE_URL=/api/v1
 - El frontend vive en `frontend/`, **separado** de `backend/`.
 - El backend es un monorepo con npm workspaces y 4 servicios (puertos 3001-3004).
 - La comunicación es **HTTP REST**; el contrato público está en
-  [`documentation/API/openapi.yaml`](../../documentation/API/openapi.yaml)
+  [`documentation/API/openapi.yaml`](../API/openapi.yaml)
   (59 operaciones, 45 rutas).
 - El juego (Godot, carpeta `GAME/`) es independiente y se integra por enlace o
   embebido (decisión pendiente en el SRS del juego).
@@ -202,7 +200,7 @@ VITE_API_BASE_URL=/api/v1
 | 7   | **Integración con el juego** (aventura y ruleta)               | `FR-FE-07`                         |
 
 > El detalle completo, con el estado de los 21 requisitos del frontend, está en
-> [`documentation/Trazabilidad.md`](../../documentation/Trazabilidad.md) §6.
+> [`documentation/Trazabilidad.md`](../Trazabilidad.md) §6.
 
 ---
 
@@ -210,7 +208,7 @@ VITE_API_BASE_URL=/api/v1
 
 - [`README.md`](./README.md) — índice de la documentación del frontend.
 - [`CHANGELOG_ESQUEMA.md`](./CHANGELOG_ESQUEMA.md) — historial de cambios del frontend.
-- [`ReadmeFrontEnd.md`](../ReadmeFrontEnd.md) — guía de uso del frontend.
-- [`documentation/Software-requeriments(SRS)/Frontend.md`](<../../documentation/Software-requeriments(SRS)/Frontend.md>) —
+- [`ReadmeFrontEnd.md`](../../frontend/ReadmeFrontEnd.md) — guía de uso del frontend.
+- [`documentation/Software-requeriments(SRS)/Frontend.md`](<../Software-requeriments(SRS)/Frontend.md>) —
   requisitos `FR-FE-*` y `NFR-FE-*`.
-- [`documentation/Trazabilidad.md`](../../documentation/Trazabilidad.md) — estado real.
+- [`documentation/Trazabilidad.md`](../Trazabilidad.md) — estado real.

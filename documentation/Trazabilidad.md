@@ -45,7 +45,7 @@ producto: cada requisito del SRS (`FR-*`, `NFR-*`) queda aquí con su **estado r
 >
 > El diseño y su porqué están en [`Catalogo-por-Familias.md`](./Catalogo-por-Familias.md)
 > y en el [ADR-0017](./Decisiones.md). El detalle técnico (rutas, capas, migraciones) está
-> en [`backend/documentation_Backend/Catalogo-por-Familias.md`](../backend/documentation_Backend/Catalogo-por-Familias.md).
+> en [`documentation/backend/Catalogo-por-Familias.md`](./backend/Catalogo-por-Familias.md).
 >
 > **Cambios en la versión anterior (1.1):** el SRS creció de 141 a 154 requisitos al añadir 13
 > requisitos que faltaban (canje del mercader, compensación entre servicios, bandeja de
@@ -390,7 +390,7 @@ código:**
 | El README raíz decía *"el equipo de tres integrantes"* y *"etapa de planificación"* | Corregido a cuatro integrantes y etapa de desarrollo (coherente con el estado real de la matriz) |
 | El README raíz describía los módulos de aplicación como *"vacíos a propósito"* | Corregido: el backend ya tiene sus módulos implementados y el frontend sus 9 páginas |
 | `backend/README.md` decía *"todavía no hay código de aplicación"* con 138 ficheros implementados y 57 endpoints operativos | **Corregido en v1.1**: §"Estado", §"Stack", árbol de directorios y §"Qué falta" actualizados |
-| `backend/documentation_Backend/Documentation01.md` estaba vacío (0 bytes) | **Corregido en v1.1**: renombrado a `README.md` y redactado como índice de la documentación del backend |
+| `documentation/backend/Documentation01.md` estaba vacío (0 bytes) | **Corregido en v1.1**: renombrado a `README.md` y redactado como índice de la documentación del backend |
 | `frontend/eslintrc.cjs` era una configuración muerta (ESLint 10 no la lee) | **Corregido en v1.1**: archivo eliminado y referencia quitada de `eslint.config.js` |
 | El frontend no tenía Prettier, a diferencia del backend | **Corregido en v1.1**: Prettier añadido con `format`/`format:check` en verde, configurado para respetar el estilo ya existente |
 | `Notifications.md` enlazaba al frontend sin nombrar ningún requisito | Enlazado a `FR-FE-11` y con la operación interna de aviso (FR-NO-10) |
@@ -407,7 +407,7 @@ código:**
 | Estructura describe módulos como vacíos; ya existen 138 ficheros en backend | `README.MD` §6.1 y §12 | **Corregido en v1.1** |
 | `frontend/eslintrc.cjs` es una configuración muerta (ESLint 10 no la lee) | `frontend/eslintrc.cjs` | **Corregido en v1.1** (eliminado) |
 | Sin script `format` ni Prettier en frontend (el backend sí) | `frontend/package.json` | **Corregido en v1.1** |
-| `Documentation01.md` vacío (0 bytes) | `backend/documentation_Backend/` | **Corregido en v1.1**: renombrado a `README.md` y redactado como índice de la documentación del backend |
+| `Documentation01.md` vacío (0 bytes) | `documentation/backend/` | **Corregido en v1.1**: renombrado a `README.md` y redactado como índice de la documentación del backend |
 
 ### 12.4 Decisiones pendientes del SRS
 

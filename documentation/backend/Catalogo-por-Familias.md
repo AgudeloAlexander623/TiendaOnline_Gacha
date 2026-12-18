@@ -7,7 +7,7 @@
 > **Estado:** diseño aprobado · **Ninguna de estas tablas existe todavía en el código.**
 > Este documento es el contrato de trabajo de las fases 2 a 7 (ver §10).
 >
-> **Decisión asociada:** [ADR-0017](../../documentation/Decisiones.md)
+> **Decisión asociada:** [ADR-0017](../Decisiones.md)
 > — *«Catálogo por familias dentro de store-service, con un solo carrito y un solo pago»*.
 
 ---
@@ -41,7 +41,7 @@ demás.
 > **Un solo servicio (`store-service`), tres dominios separados dentro, un solo carrito.**
 
 El porqué de esa elección y las alternativas descartadas están en el
-[ADR-0017](../../documentation/Decisiones.md). Lo que le afecta al que programa:
+[ADR-0017](../Decisiones.md). Lo que le afecta al que programa:
 
 - **No se crea ningún servicio nuevo.** Ni base de datos, ni puerto, ni configuración.
 - Los **nombres de ruta ya son los del futuro microservicio**
@@ -274,8 +274,8 @@ LICENSE_KEY_ENCRYPTION_KEY=dev-only-32-byte-key-change-me-in-production
 ```
 
 > En producción esta clave **nunca** se versiona: vive fuera del repositorio (ver
-> [ADR-0013](../../documentation/Decisiones.md)
-> y la [política de seguridad documental](../../documentation/Politica-de-Seguridad-Documental.md)).
+> [ADR-0013](../Decisiones.md)
+> y la [política de seguridad documental](../Politica-de-Seguridad-Documental.md)).
 > Rotar la clave obliga a re-cifrar las claves existentes: eso es una decisión pendiente
 > (ver §12).
 
@@ -363,13 +363,13 @@ Las pruebas 1, 2 y 7 son las **críticas**: son las que@Slfían perder una venta
 
 ## 13. Referencias
 
-- [ADR-0017](../../documentation/Decisiones.md) — la decisión de arquitectura y sus
+- [ADR-0017](../Decisiones.md) — la decisión de arquitectura y sus
   alternativas descartadas.
-- [`documentation/Catalogo-por-Familias.md`](../../documentation/Catalogo-por-Familias.md) —
+- [`documentation/Catalogo-por-Familias.md`](../Catalogo-por-Familias.md) —
   la versión de este documento a nivel de proyecto (alcance, negocio y fases).
-- [Contrato de la API](../../documentation/API/openapi.yaml) — la fuente de verdad de las
+- [Contrato de la API](../API/openapi.yaml) — la fuente de verdad de las
   rutas y las formas.
-- [`Diccionario de datos`](../../documentation/Diccionario-de-Datos.md) — se actualiza en la
+- [`Diccionario de datos`](../Diccionario-de-Datos.md) — se actualiza en la
   fase 7, cuando las tablas existan.
-- [`Trazabilidad`](../../documentation/Trazabilidad.md) — el estado real de cada requisito.
+- [`Trazabilidad`](../Trazabilidad.md) — el estado real de cada requisito.
 - [`README.md`](./README.md) — índice de la documentación del backend.

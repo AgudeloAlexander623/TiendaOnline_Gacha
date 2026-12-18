@@ -187,7 +187,7 @@ existen las carpetas y los marcadores `.gitkeep`.
 
 ## 11. Decisiones pendientes
 
-1. Ubicación definitiva: esta carpeta o `backend/services/fraud-service/`.
+1. Ubicación definitiva: `security/analisis-de-fraude/` (código) o `backend/services/fraud-service/`.
 2. Reglas iniciales y umbrales por dominio.
 3. Política de retención de eventos y casos.
 4. Evaluación síncrona opcional: sí o no en el MVP.

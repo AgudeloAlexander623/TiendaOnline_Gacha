@@ -5,7 +5,7 @@
 > **Versión:** 1.0
 > **Fecha:** 2026-10-18
 > **Fuentes:** `README.MD` (raíz), `backend/README.md`, `frontend/ReadmeFrontEnd.md`,
-> `frontend/documentation/FRONTEND_ARCHITECTURE.md`
+> `documentation/frontend/FRONTEND_ARCHITECTURE.md`
 
 ---
 

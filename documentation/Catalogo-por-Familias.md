@@ -11,7 +11,7 @@
 > **Decisión asociada:** [ADR-0017](./Decisiones.md).
 >
 > **Detalle técnico equivalente:**
-> [`backend/documentation_Backend/Catalogo-por-Familias.md`](../backend/documentation_Backend/Catalogo-por-Familias.md)
+> [`documentation/backend/Catalogo-por-Familias.md`](./backend/Catalogo-por-Familias.md)
 > (rutas, capas, variables, migraciones y pruebas).
 
 ---
@@ -255,5 +255,5 @@ renumera.
 - [`Epicas-e-Historias.md`](./Epicas-e-Historias.md) — `US-20`.
 - [`Historias-Tecnicas.md`](./Historias-Tecnicas.md) — `TS-25`…`TS-29`.
 - [`Trazabilidad.md`](./Trazabilidad.md) — el estado real de todo lo anterior.
-- [`backend/documentation_Backend/Catalogo-por-Familias.md`](../backend/documentation_Backend/Catalogo-por-Familias.md)
+- [`documentation/backend/Catalogo-por-Familias.md`](./backend/Catalogo-por-Familias.md)
   — el detalle técnico: rutas, capas, variables, migraciones y pruebas.

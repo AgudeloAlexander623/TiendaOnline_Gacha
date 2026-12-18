@@ -4,7 +4,7 @@
 > **Estado:** Borrador para revisión
 > **Versión:** 1.0 — 2026-10-18
 > **Tecnología de referencia:** React + TypeScript + Vite + Tailwind CSS
-> **Documento base:** `frontend/ReadmeFrontEnd.md` y `frontend/documentation/FRONTEND_ARCHITECTURE.md`
+> **Documento base:** `frontend/ReadmeFrontEnd.md` y `documentation/frontend/FRONTEND_ARCHITECTURE.md`
 
 ---
 
@@ -109,7 +109,7 @@ modificando la página.
 ## 9. Referencias
 
 - `frontend/ReadmeFrontEnd.md`: guía de entrada y comandos.
-- `frontend/documentation/FRONTEND_ARCHITECTURE.md`: estructura de carpetas y principios.
+- `documentation/frontend/FRONTEND_ARCHITECTURE.md`: estructura de carpetas y principios.
 - [`API/openapi.yaml`](../API/openapi.yaml): contrato de la API que consume la interfaz.
 - [`Notifications.md`](./Notifications.md): requisitos de los avisos que la interfaz muestra
   (`FR-FE-11`).

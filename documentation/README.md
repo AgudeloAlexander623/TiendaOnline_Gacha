@@ -35,6 +35,37 @@ Piensa en esta carpeta como un edificio con entradas distintas según lo que nec
 | **¿Cómo se escribe el código aquí?** | [Guía de estilo de código](./Estilo-de-Codigo.md) |
 | **¿Cómo se prueba lo crítico?** | [Estrategia de pruebas](./Estrategia-de-Pruebas.md) |
 | **¿Qué ha cambiado y en qué versión?** | [Changelog](./CHANGELOG.md) |
+| **¿Cómo está construido el backend por dentro?** | [Documentación del backend](./backend/README.md) |
+| **¿Cómo está organizado el frontend?** | [Documentación del frontend](./frontend/README.md) |
+| **¿Cómo se protege la economía y se analiza el fraude?** | [Documentación de seguridad](./security/README.md) |
+
+### 1.1 Cómo está organizada esta carpeta
+
+Toda la documentación del proyecto vive aquí; ya no hay carpetas de documentación
+repartidas dentro de `backend/`, `frontend/` ni `security/`:
+
+```text
+documentation/
+├── README.md                       # Este índice maestro
+├── backend/                        # Documentación técnica del backend
+│   ├── README.md                   #   Servicios, módulos y convenciones
+│   ├── Catalogo-por-Familias.md    #   Diseño técnico del catálogo por familias
+│   └── Modulo-de-Seguridad-Economy-Service.md
+├── frontend/                       # Documentación técnica del frontend
+│   ├── README.md
+│   ├── FRONTEND_ARCHITECTURE.md
+│   ├── CHANGELOG_ESQUEMA.md
+│   └── personal/                   #   Notas individuales por desarrollador
+├── security/                       # Diseño de seguridad y análisis de fraude
+│   ├── README.md
+│   ├── analisis-de-fraude/
+│   └── seguridad-de-economia/      #   docs/, contracts/ y tests/
+├── Software-requeriments(SRS)/     # Requisitos funcionales y no funcionales
+├── Casos-de-Uso/                   # Casos de uso (UC-*)
+├── API/                            # Contrato OpenAPI 3.1
+├── diagramas de flujo/             # Diagramas SVG y su generador
+└── ...                             # Decisiones, trazabilidad, pruebas, guías, etc.
+```
 
 ---
 
@@ -98,7 +129,22 @@ Piensa en esta carpeta como un edificio con entradas distintas según lo que nec
 | [`Politica-de-Seguridad-Documental.md`](./Politica-de-Seguridad-Documental.md) | Qué se puede publicar y qué no: las 3 capas de información, manejo de secretos y checklist previo |
 | [`Glosario.md`](./Glosario.md) | Todos los términos del proyecto (ruleta, lote, JWT, migración…) explicados para juniors |
 
-### 2.6 Proceso del equipo
+### 2.6 Documentación por componente
+
+| Documento | Qué contiene |
+| --- | --- |
+| [`backend/README.md`](./backend/README.md) | Guía técnica del backend: los 4 servicios, módulos, patrón de código, convenciones y puesta en marcha |
+| [`backend/Catalogo-por-Familias.md`](./backend/Catalogo-por-Familias.md) | Diseño técnico del catálogo por familias (periféricos, licencias y juegos) en `store-service` |
+| [`backend/Modulo-de-Seguridad-Economy-Service.md`](./backend/Modulo-de-Seguridad-Economy-Service.md) | Estructura prevista del módulo de seguridad preventiva dentro de `economy-service` |
+| [`frontend/README.md`](./frontend/README.md) | Guía de la documentación del frontend y uso de `personal/` |
+| [`frontend/FRONTEND_ARCHITECTURE.md`](./frontend/FRONTEND_ARCHITECTURE.md) | Arquitectura real del frontend: carpetas, dominios, proxy con el backend y pendientes |
+| [`frontend/CHANGELOG_ESQUEMA.md`](./frontend/CHANGELOG_ESQUEMA.md) | Historial técnico de cambios del frontend |
+| [`frontend/personal/README.md`](./frontend/personal/README.md) | Cómo registrar notas individuales por desarrollador del frontend |
+| [`security/README.md`](./security/README.md) | Diseño del área de seguridad: seguridad de la economía y análisis de fraude |
+| [`security/analisis-de-fraude/README.md`](./security/analisis-de-fraude/README.md) | Diseño del servicio Python `fraud-service` |
+| [`security/seguridad-de-economia/README.md`](./security/seguridad-de-economia/README.md) | Controles preventivos, invariantes del monedero, amenazas, anti-cheat, gacha, pagos y operación |
+
+### 2.7 Proceso del equipo
 
 | Documento | Qué contiene |
 | --- | --- |

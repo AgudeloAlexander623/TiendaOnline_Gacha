@@ -83,7 +83,7 @@ por servicio”. Por eso los controles viven aquí y el servicio Python solo ana
 - Ausencia de datos sensibles en logs y eventos.
 
 La lista completa está en
-[`security/seguridad-de-economia/tests/escenarios-de-abuso.md`](../../../../../../security/seguridad-de-economia/tests/escenarios-de-abuso.md).
+[`documentation/security/seguridad-de-economia/tests/escenarios-de-abuso.md`](../security/seguridad-de-economia/tests/escenarios-de-abuso.md).
 
 ---
 

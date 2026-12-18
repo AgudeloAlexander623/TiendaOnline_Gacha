@@ -31,7 +31,7 @@
   comportamiento.
 - Se eliminó `eslintrc.cjs`, una configuración **muerta** (ESLint 10 usa el formato
   _flat_ y no la leía). `eslint.config.js` ya lo ignoraba.
-- `documentation/FRONTEND_ARCHITECTURE.md` se reescribió para reflejar el estado real
+- `documentation/frontend/FRONTEND_ARCHITECTURE.md` se reescribió para reflejar el estado real
   (9 páginas, 0 llamadas HTTP, proxy por prefijo) en vez de un esquema propuesto.
 
 ---
@@ -47,8 +47,8 @@
   `game-integration`, `orders`, `profile`, `wallet`.
 - Carpetas base: `app/`, `components/`, `config/`, `hooks/`, `layouts/`, `lib/`,
   `pages/`, `routes/`, `services/`, `store/`, `types/`, `utils/`, `assets/`.
-- Carpeta `documentation/` con documentación personal por desarrollador y
-  `documentation/personal/` para registros individuales.
+- Documentación del frontend centralizada en `documentation/frontend/`, con
+  `documentation/frontend/personal/` para registros individuales.
 - `.env.example` con las variables de Vite.
 - `FRONTEND_ARCHITECTURE.md` con el esquema detallado de arquitectura.
 - `ReadmeFrontEnd.md` actualizado con las instrucciones del frontend.

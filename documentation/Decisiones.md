@@ -754,7 +754,7 @@ con un solo pago.**
 ### Diseño completo
 
 - [`Catalogo-por-Familias.md`](./Catalogo-por-Familias.md) — alcance, negocio y fases.
-- [`backend/documentation_Backend/Catalogo-por-Familias.md`](../backend/documentation_Backend/Catalogo-por-Familias.md)
+- [`documentation/backend/Catalogo-por-Familias.md`](./backend/Catalogo-por-Familias.md)
   — rutas, capas, variables, migraciones y pruebas.
 
 ---

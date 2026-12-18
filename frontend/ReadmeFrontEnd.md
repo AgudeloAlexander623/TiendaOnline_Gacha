@@ -3,7 +3,7 @@
 Guía para entender, levantar y trabajar en la parte visual de GearQuest.
 
 > Este documento es la **puerta de entrada** al frontend. El detalle técnico de la arquitectura vive en
-> [`documentation/FRONTEND_ARCHITECTURE.md`](documentation/FRONTEND_ARCHITECTURE.md); aquí no se repite.
+> [`documentation/frontend/FRONTEND_ARCHITECTURE.md`](../documentation/frontend/FRONTEND_ARCHITECTURE.md); aquí no se repite.
 
 ## ¿Qué es este proyecto?
 
@@ -89,7 +89,6 @@ cp .env.example .env.local
 
 ```text
 frontend/
-├── documentation/   # Documentación (arquitectura, cambios por desarrollador)
 ├── public/          # Archivos estáticos que se sirven tal cual
 ├── src/             # Todo el código de la aplicación
 ├── .env.example     # Plantilla de variables de entorno
@@ -117,7 +116,7 @@ Dentro de `src/`, cada carpeta tiene una responsabilidad concreta:
 | `assets/`                  | Imágenes, íconos y fuentes.                                                                                                                       |
 | `routes/`                  | Definición de rutas.                                                                                                                              |
 
-La explicación detallada de esta organización está en [`documentation/FRONTEND_ARCHITECTURE.md`](documentation/FRONTEND_ARCHITECTURE.md).
+La explicación detallada de esta organización está en [`documentation/frontend/FRONTEND_ARCHITECTURE.md`](../documentation/frontend/FRONTEND_ARCHITECTURE.md).
 
 ## Cómo trabajar en este frontend
 
@@ -125,16 +124,16 @@ La explicación detallada de esta organización está en [`documentation/FRONTEN
 - **Un componente por archivo**, con nombres claros y en inglés (el código se escribe en inglés; los comentarios y la documentación, en español).
 - **Interfaz en lenguaje de negocio**: piensa en la persona que usará la tienda, no solo en que el código funcione.
 - **No dupliques lógica**: si algo se repite, muévelo a `lib/`, `utils/` o `components/shared/`.
-- **Documenta lo que haces** en `documentation/personal/` (un archivo por desarrollador o tarea), como explica [`documentation/README.md`](documentation/README.md).
+- **Documenta lo que haces** en `documentation/frontend/personal/` (un archivo por desarrollador o tarea), como explica [`documentation/frontend/README.md`](../documentation/frontend/README.md).
 - **No toques código ajeno sin autorización**: es una norma del proyecto.
 
 ## Documentación relacionada
 
 | Documento                                                                          | Contenido                                        |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------ |
-| [`documentation/FRONTEND_ARCHITECTURE.md`](documentation/FRONTEND_ARCHITECTURE.md) | Arquitectura, principios y estructura detallada. |
-| [`documentation/CHANGELOG_ESQUEMA.md`](documentation/CHANGELOG_ESQUEMA.md)         | Historial del esquema del proyecto.              |
-| [`documentation/README.md`](documentation/README.md)                               | Cómo registrar tu documentación personal.        |
+| [`documentation/frontend/FRONTEND_ARCHITECTURE.md`](../documentation/frontend/FRONTEND_ARCHITECTURE.md) | Arquitectura, principios y estructura detallada. |
+| [`documentation/frontend/CHANGELOG_ESQUEMA.md`](../documentation/frontend/CHANGELOG_ESQUEMA.md)         | Historial del esquema del proyecto.              |
+| [`documentation/frontend/README.md`](../documentation/frontend/README.md)                               | Cómo registrar tu documentación personal.        |
 | `README.MD` (raíz del proyecto)                                                    | Visión general del proyecto completo.            |
 
 ## Problemas frecuentes

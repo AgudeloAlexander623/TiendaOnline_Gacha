@@ -42,7 +42,7 @@ documentation/
 4. **No incluyas secretos, tokens ni datos sensibles.**
 
 > **El changelog no va aquí.** Los cambios que afectan al proyecto entero se anotan en el
-> [`CHANGELOG.md`](../../documentation/CHANGELOG.md) del proyecto; este de la carpeta es
+> [`CHANGELOG.md`](../CHANGELOG.md) del proyecto; este de la carpeta es
 > el historial **técnico del frontend**.
 
 ---
@@ -54,10 +54,10 @@ El frontend es una parte del proyecto; su documentación **técnica** está aqu�
 
 | Documento               | Dónde                                                                                                                  | Qué contiene                        |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| Requisitos del frontend | [`documentation/Software-requeriments(SRS)/Frontend.md`](<../../documentation/Software-requeriments(SRS)/Frontend.md>) | `FR-FE-*` y `NFR-FE-*`              |
-| Contrato de la API      | [`documentation/API/README.md`](../../documentation/API/README.md)                                                     | Las 59 operaciones del backend      |
-| Estado real             | [`documentation/Trazabilidad.md`](../../documentation/Trazabilidad.md)                                                 | Qué está hecho y qué no             |
-| Manual de usuario       | [`documentation/Manual-de-Usuario.md`](../../documentation/Manual-de-Usuario.md)                                       | Qué puede hacer una persona usuaria |
+| Requisitos del frontend | [`documentation/Software-requeriments(SRS)/Frontend.md`](<../Software-requeriments(SRS)/Frontend.md>) | `FR-FE-*` y `NFR-FE-*`              |
+| Contrato de la API      | [`documentation/API/README.md`](../API/README.md)                                                     | Las 59 operaciones del backend      |
+| Estado real             | [`documentation/Trazabilidad.md`](../Trazabilidad.md)                                                 | Qué está hecho y qué no             |
+| Manual de usuario       | [`documentation/Manual-de-Usuario.md`](../Manual-de-Usuario.md)                                       | Qué puede hacer una persona usuaria |
 
 ---
 

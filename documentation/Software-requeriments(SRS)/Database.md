@@ -85,7 +85,7 @@ crean automáticamente con `infra/docker/initdb/01-create-databases.sql`.
 > `GameSpec`). **Todavía no existen en el código**: se crean en la fase 2 del trabajo
 > descrito en [`Catalogo-por-Familias.md`](../Catalogo-por-Familias.md), y el diccionario y
 > el diagrama 09 se actualizan en esa misma fase. El detalle está en
-> [`backend/documentation_Backend/Catalogo-por-Familias.md`](../../backend/documentation_Backend/Catalogo-por-Familias.md)
+> [`documentation/backend/Catalogo-por-Familias.md`](../backend/Catalogo-por-Familias.md)
 > §3.
 
 ## 7. Criterios de aceptación del área

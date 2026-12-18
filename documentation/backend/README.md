@@ -13,13 +13,13 @@
 
 | Documento | Qué contiene | Dónde vive |
 | --- | --- | --- |
-| **Contrato de la API pública** | Las 59 operaciones que consumen el frontend y el juego (`openapi.yaml`, 45 rutas) | [`documentation/API/`](../../documentation/API/README.md) |
-| **Contrato entre servicios** | Las 6 operaciones internas entre microservicios, con sus esquemas | [`documentation/Contrato-entre-servicios.md`](../../documentation/Contrato-entre-servicios.md) |
-| **SRS del backend** | `FR-BE-*` y `NFR-BE-*`: qué debe cumplir cada servicio | [`documentation/Software-requeriments(SRS)/Backend.md`](../../documentation/Software-requeriments(SRS)/Backend.md) |
-| **Reglas de negocio** | `FR-BR-*`: monedas, descuentos, vencimientos | [`documentation/Software-requeriments(SRS)/Business-Rules.md`](../../documentation/Software-requeriments(SRS)/Business-Rules.md) |
-| **Modelo de datos** | Los 26 modelos Prisma, explicados campo a campo | [`documentation/Diccionario-de-Datos.md`](../../documentation/Diccionario-de-Datos.md) |
-| **Trazabilidad** | El estado real de los 164 requisitos (`✅` / `⚠️` / `⬜`) | [`documentation/Trazabilidad.md`](../../documentation/Trazabilidad.md) |
-| **Guía del backend** | Convenciones de código, nombres, estilo | [`../README.md`](../README.md) |
+| **Contrato de la API pública** | Las 59 operaciones que consumen el frontend y el juego (`openapi.yaml`, 45 rutas) | [`documentation/API/`](../API/README.md) |
+| **Contrato entre servicios** | Las 6 operaciones internas entre microservicios, con sus esquemas | [`documentation/Contrato-entre-servicios.md`](../Contrato-entre-servicios.md) |
+| **SRS del backend** | `FR-BE-*` y `NFR-BE-*`: qué debe cumplir cada servicio | [`documentation/Software-requeriments(SRS)/Backend.md`](../Software-requeriments(SRS)/Backend.md) |
+| **Reglas de negocio** | `FR-BR-*`: monedas, descuentos, vencimientos | [`documentation/Software-requeriments(SRS)/Business-Rules.md`](../Software-requeriments(SRS)/Business-Rules.md) |
+| **Modelo de datos** | Los 26 modelos Prisma, explicados campo a campo | [`documentation/Diccionario-de-Datos.md`](../Diccionario-de-Datos.md) |
+| **Trazabilidad** | El estado real de los 164 requisitos (`✅` / `⚠️` / `⬜`) | [`documentation/Trazabilidad.md`](../Trazabilidad.md) |
+| **Guía del backend** | Convenciones de código, nombres, estilo | [`../README.md`](../../backend/README.md) |
 | **Catálogo por familias** | Diseño técnico del catálogo de periféricos, licencias y juegos (rutas, modelo de datos, seguridad de las claves) | [`./Catalogo-por-Familias.md`](./Catalogo-por-Familias.md) |
 
 > **Cómo se reparte la documentación entre las dos carpetas:** los **requisitos** (qué debe
@@ -33,7 +33,7 @@
 > La única excepción a esa regla es una funcionalidad que se documenta **entera** en los
 > dos sitios porque se lee desde los dos lados: [`Catalogo-por-Familias.md`](./Catalogo-por-Familias.md)
 > (detalle técnico, aquí) y
-> [`documentation/Catalogo-por-Familias.md`](../../documentation/Catalogo-por-Familias.md)
+> [`documentation/Catalogo-por-Familias.md`](../Catalogo-por-Familias.md)
 > (alcance y negocio, a nivel de proyecto). Cada uno tiene su propio índice y su propio
 > público; ninguno es copia literal del otro.
 
@@ -112,10 +112,10 @@ src/modules/<dominio>/
 
 - [`./Catalogo-por-Familias.md`](./Catalogo-por-Familias.md) — diseño técnico del catálogo
   por familias (periféricos, licencias, juegos) con carrito único.
-- [`README.md`](../README.md) — guía de puesta en marcha y comandos del backend.
-- [`../../documentation/Trazabilidad.md`](../../documentation/Trazabilidad.md) — qué está
+- [`README.md`](../../backend/README.md) — guía de puesta en marcha y comandos del backend.
+- [`documentation/Trazabilidad.md`](../Trazabilidad.md) — qué está
   hecho y qué no, requisito por requisito.
-- [`../../documentation/Historias-Tecnicas.md`](../../documentation/Historias-Tecnicas.md) —
+- [`documentation/Historias-Tecnicas.md`](../Historias-Tecnicas.md) —
   las tareas técnicas que implementan la integración entre servicios y el catálogo por
   familias.
 

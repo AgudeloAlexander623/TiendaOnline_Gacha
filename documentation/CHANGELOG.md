@@ -39,6 +39,18 @@ de una respuesta de la API o el nombre de un `code` de error.
 
 *(Aquí se añade lo que ya está en `main` pero aún no se ha etiquetado con un número.)*
 
+### Cambiado — documentación centralizada en `documentation/` (2026-12-18)
+
+- **Una sola carpeta de documentación:** se movieron a `documentation/` el antiguo
+  `backend/documentation_Backend/` (ahora `documentation/backend/`),
+  `frontend/documentation/` (ahora `documentation/frontend/`) y los documentos de
+  `security/` (ahora `documentation/security/`). El código de `security/` conserva
+  solo sus carpetas reservadas con `.gitkeep`.
+- Se actualizaron los enlaces relativos de todos los documentos afectados y el índice
+  maestro [`documentation/README.md`](./README.md) incluye ahora la sección
+  **1.1 Cómo está organizada esta carpeta** y el índice **2.6 Documentación por
+  componente**.
+
 ### Añadido — catálogo por familias (documentación, 2026-10-22)
 
 > **Fase 0 del catálogo por familias:** solo **documentos**. No hay ni una línea de código
@@ -47,7 +59,7 @@ de una respuesta de la API o el nombre de un `code` de error.
 - **2 documentos nuevos sobre el catálogo por familias**, uno por cada capa de la
   documentación: [`documentation/Catalogo-por-Familias.md`](./Catalogo-por-Familias.md)
   (alcance, recorrido de compra, reglas por familia, fases y riesgos) y
-  [`backend/documentation_Backend/Catalogo-por-Familias.md`](../backend/documentation_Backend/Catalogo-por-Familias.md)
+  [`documentation/backend/Catalogo-por-Familias.md`](./backend/Catalogo-por-Familias.md)
   (rutas, modelo de datos, capas de archivos, cifrado de claves, migración y pruebas).
   No son copia uno del otro: cada uno tiene su público y su índice.
 - **10 requisitos nuevos en el SRS** (de 154 a **164**), **sin renumerar ninguno** de los
@@ -87,10 +99,10 @@ de una respuesta de la API o el nombre de un `code` de error.
   mantiene, con un filtro opcional `?kind=`. El contrato pasa de **59 operaciones en 45
   rutas** a **74 operaciones en 53 rutas**. Es un **cambio rompedor**, permitido porque el
   frontend todavía no hace llamadas HTTP (`FR-FE-10` ⬜).
-- **`backend/documentation_Backend/README.md`:** se añadió el documento del catálogo al
+- **`documentation/backend/README.md`:** se añadió el documento del catálogo al
   índice, se pasó el recuento de requisitos a 164 y se explicó **cómo se reparte la
   documentación entre las dos carpetas** (requisitos en `documentation/`, detalle de
-  implementación en `backend/documentation_Backend/`).
+  implementación en `documentation/backend/`).
 
 ### Seguridad — catálogo por familias
 
@@ -117,9 +129,9 @@ de una respuesta de la API o el nombre de un `code` de error.
 - **6 historias técnicas nuevas** (`documentation/Historias-Tecnicas.md`): TS-19 (canje del mercader), TS-20 (compensación de débitos), TS-21 (idempotencia persistida), TS-22 (token interno service-to-service), TS-23 (módulo de notificaciones) y TS-24 (comando global de arranque). El documento pasa de 18 a **24 historias técnicas**.
 - **2 operaciones internas en el contrato entre servicios:** `POST /internal/merchant/redemptions` (canje del mercader) y `POST /internal/notifications` (aviso interno). El contrato pasa de 4 a **6 operaciones**; las secciones siguientes se renumeraron (§8→§10, §9→§11, §10→§12, §11→§13) y se actualizaron todas las referencias cruzadas.
 - **Campos de partida de aventura en el contrato** (`Contrato-entre-servicios.md` §7): `outcome`, `mapId`, `enemiesDefeated`, `bossesDefeated`, `itemsObtained`, `chestSaved` e `itemsRetained`, con el mapeo de los enums `GameType` (`MINIGAME` = aventura, `GACHA` = ruleta) y `GameSessionStatus` (`FINISHED` = completada, `ABANDONED` = abandonada/muerte, `REJECTED` = descartada).
-- **Documentación del backend:** `backend/documentation_Backend/Documentation01.md` (que estaba vacío, 0 bytes) se renombró a `README.md` y se redactó como índice de la documentación del backend.
+- **Documentación del backend:** `documentation/backend/Documentation01.md` (que estaba vacío, 0 bytes) se renombró a `README.md` y se redactó como índice de la documentación del backend.
 - **Dominios `notifications/` y `admin/`** en `frontend/src/features/`, preparados para `FR-FE-11` y `FR-FE-12`.
-- **`frontend/documentation/personal/README.md`:** plantilla y reglas de uso de la carpeta de documentación individual, que estaba sin explicación (solo un `.gitkeep`).
+- **`documentation/frontend/personal/README.md`:** plantilla y reglas de uso de la carpeta de documentación individual, que estaba sin explicación (solo un `.gitkeep`).
 - **2 decisiones de arquitectura nuevas** (`documentation/Decisiones.md`): **ADR-0015** «Una única URL base en el frontend, con proxy inverso por prefijo» (el porqué del proxy) y **ADR-0016** «El juego es una aventura metroidvania; la ruleta y el mercader son sus componentes» (la fuente de verdad del alcance del juego). El documento pasa de 14 a **16 ADR**.
 
 ### Cambiado
@@ -127,7 +139,7 @@ de una respuesta de la API o el nombre de un `code` de error.
 - **Matriz de trazabilidad v1.1** (`documentation/Trazabilidad.md`): 154 requisitos (antes 141) con el recuento real **58 ✅ / 35 ⚠️ / 61 ⬜**, 13 filas nuevas, §12.1 ampliado a 15 ítems de deuda, §12.2 con las contradicciones corregidas y §12.4 con las **44 decisiones** pendientes del SRS.
 - **Contrato de API:** la documentación aclara que las **65 rutas** registradas equivalen a **59 operaciones** distintas (los 8 endpoints de salud colapsan en 2 rutas únicas) y que el conjunto `(método, ruta)` del código y el de `openapi.yaml` **coinciden uno a uno**. Se añadió el enlace al contrato entre servicios (§3.1).
 - **`backend/README.md`:** el estado, el stack, el árbol de directorios y la sección «Próximos pasos» se reescribieron con la realidad del código (138 ficheros, 26 modelos, 57 endpoints) y se sustituyeron por una tabla de lo que **falta**, con el requisito que lo respalda.
-- **`frontend/documentation/FRONTEND_ARCHITECTURE.md`:** pasa de «esquema propuesto, sin código» a la arquitectura **real** (9 páginas, 0 llamadas HTTP, proxy por prefijo, dominios y requisitos).
+- **`documentation/frontend/FRONTEND_ARCHITECTURE.md`:** pasa de «esquema propuesto, sin código» a la arquitectura **real** (9 páginas, 0 llamadas HTTP, proxy por prefijo, dominios y requisitos).
 - **`frontend/ReadmeFrontEnd.md`:** se actualizó el estado del proyecto, la explicación de las variables de entorno y la tabla de dominios.
 
 ### Corregido
@@ -137,7 +149,7 @@ de una respuesta de la API o el nombre de un `code` de error.
 - **`FR-DB-01` pasa a ⚠️:** el SRS pedía «credenciales propias» por base de datos, pero las cuatro usan el mismo rol `postgres:postgres` (solo difieren en el nombre de la base). La matriz ahora lo dice con su evidencia.
 - **README raíz:** «el equipo de tres integrantes» → cuatro; «etapa de planificación» → desarrollo; la descripción de los módulos como «vacíos a propósito» → el estado real del backend y del frontend.
 - **Referencias cruzadas rotas:** los casos de uso enlazaban a requisitos inexistentes (`FR-GA-04`, `FR-GA-08`); `Security.md` apuntaba a `§8` del contrato entre servicios, que al renumerar pasó a ser `§10`.
-- **`documentation/CHANGELOG_ESQUEMA.md`** (frontend) decía «ARCHITECTURE.md», pero el fichero real es `FRONTEND_ARCHITECTURE.md`, y mantenía un changelog paralelo que contradecía la regla de un único changelog por proyecto.
+- **`documentation/frontend/CHANGELOG_ESQUEMA.md`** (frontend) decía «ARCHITECTURE.md», pero el fichero real es `FRONTEND_ARCHITECTURE.md`, y mantenía un changelog paralelo que contradecía la regla de un único changelog por proyecto.
 - **`documentation/Decisiones.md`:** ADR-0008 ya no dice que al frontend «le falta Prettier» (ya lo tiene) y apunta al ADR-0015 nuevo.
 
 ### Seguridad

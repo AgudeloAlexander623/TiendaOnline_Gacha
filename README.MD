@@ -267,7 +267,6 @@ Tienda_online_gacha/                # Raíz del monorepo (proyecto GearQuest)
 │   ├── packages/
 │   │   └── common/                 # Código y utilidades compartidas (@gearquest/common)
 │   ├── infra/docker/               # docker-compose.yml e initdb/ para PostgreSQL local
-│   ├── documentation_Backend/      # Documentación del backend
 │   ├── package.json                # Raíz del workspace (workspaces y tooling)
 │   ├── tsconfig.base.json
 │   └── vitest.config.ts
@@ -291,7 +290,6 @@ Tienda_online_gacha/                # Raíz del monorepo (proyecto GearQuest)
 │   │   ├── App.tsx
 │   │   ├── index.css
 │   │   └── main.tsx
-│   ├── documentation/              # Esquema de arquitectura y documentación personal
 │   ├── index.html
 │   ├── package.json
 │   ├── tailwind.config.js
@@ -304,6 +302,9 @@ Tienda_online_gacha/                # Raíz del monorepo (proyecto GearQuest)
 │   ├── Software-requeriments(SRS)/ #   Requisitos funcionales y no funcionales
 │   ├── Casos-de-Uso/               #   Casos de uso (UC-*)
 │   ├── API/                        #   Contrato OpenAPI 3.1 + guía de la API
+│   ├── backend/                    #   Documentación técnica del backend (servicios, catálogo, seguridad)
+│   ├── frontend/                   #   Arquitectura, changelog y notas personales del frontend
+│   ├── security/                   #   Diseño de seguridad de la economía y análisis de fraude
 │   ├── diagramas de flujo/         #   9 diagramas SVG (flujos, arquitectura, secuencias, estados, modelo de datos)
 │   ├── Trazabilidad.md             #   Estado real de cada requisito
 │   └── ...                         #   Decisiones, glosario, pruebas, despliegue, changelog, etc.
@@ -397,7 +398,7 @@ npm run build
 npm run preview
 ```
 
-**Documentación arquitectura frontend:** [frontend/documentation/FRONTEND_ARCHITECTURE.md](frontend/documentation/FRONTEND_ARCHITECTURE.md)
+**Documentación arquitectura frontend:** [documentation/frontend/FRONTEND_ARCHITECTURE.md](documentation/frontend/FRONTEND_ARCHITECTURE.md)
 
 ### Backend (Monorepo Node/TS)
 

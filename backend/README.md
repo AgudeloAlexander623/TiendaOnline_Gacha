@@ -67,7 +67,6 @@ backend/
 │   └── docker/
 │       ├── docker-compose.yml   # PostgreSQL local
 │       └── initdb/01-create-databases.sql
-├── documentation_Backend/       # Documentación del backend
 ├── .editorconfig
 ├── .env.example                 # Referencia de variables comunes y puertos
 ├── .gitignore

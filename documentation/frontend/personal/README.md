@@ -18,9 +18,9 @@ frontend: qué se cambió, por qué, qué dudas quedaron y qué `TODO` se dejó.
 ## Qué **no** va aquí
 
 - El **changelog** del frontend → [`../CHANGELOG_ESQUEMA.md`](../CHANGELOG_ESQUEMA.md).
-- El **changelog** del proyecto → [`../../../documentation/CHANGELOG.md`](../../../documentation/CHANGELOG.md).
+- El **changelog** del proyecto → [`../../../documentation/CHANGELOG.md`](../../CHANGELOG.md).
 - La **arquitectura** → [`../FRONTEND_ARCHITECTURE.md`](../FRONTEND_ARCHITECTURE.md).
-- Los **requisitos** → [`../../../documentation/Software-requeriments(SRS)/Frontend.md`](<../../../documentation/Software-requeriments(SRS)/Frontend.md>).
+- Los **requisitos** → [`../../../documentation/Software-requeriments(SRS)/Frontend.md`](<../../Software-requeriments(SRS)/Frontend.md>).
 
 ## Plantilla sugerida
 

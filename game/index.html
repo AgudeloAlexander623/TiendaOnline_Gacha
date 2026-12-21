@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NECRO-CITY — Prototipo Pixel-Art</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="top-bar">
+      <div class="brand">NECRO-CITY <span class="tag">PIXEL-ART SOULSLIKE</span></div>
+      <div class="controls-switch">
+        <button id="btnCtrl1" class="active">Control-1 (WASD + J/K/L/H)</button>
+        <button id="btnCtrl2">Control-2 (Flechas + Z/X/V/Espacio)</button>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <canvas id="game" width="960" height="480"></canvas>
+
+      <!-- Selector de clase (Fase 0 -> Inicio) -->
+      <section id="classModal" class="modal">
+        <div class="modal-card">
+          <h2>ELIGE TU PROTOCOLO (CLASE)</h2>
+          <p class="sub">El escalado define tu daño con Espadas (STR/AGI), Armas Tech (TEC) y Magia (SYN).</p>
+          <div id="classGrid" class="class-grid"></div>
+          <button id="startGameBtn" class="primary-btn">ENTRAR AL UMBRAL</button>
+        </div>
+      </section>
+
+      <!-- Inventario (Tecla I) -->
+      <section id="invModal" class="modal hidden">
+        <div class="modal-card compact">
+          <h2>INVENTARIO &amp; ESTADÍSTICAS</h2>
+          <div id="invContent" class="inv-content"></div>
+          <p class="hint">Presiona <strong>I</strong> para cerrar</p>
+        </div>
+      </section>
+
+      <!-- Overlay de Muerte / Victoria -->
+      <section id="statusBanner" class="banner hidden"></section>
+    </main>
+
+    <footer class="hud">
+      <div class="bars">
+        <div class="bar-row">
+          <span>VIT</span>
+          <div class="bar"><div id="hpFill" class="fill hp"></div></div>
+          <span id="hpText">0/0</span>
+        </div>
+        <div class="bar-row">
+          <span>NRG</span>
+          <div class="bar"><div id="nrgFill" class="fill nrg"></div></div>
+          <span id="nrgText">0/0</span>
+        </div>
+        <div class="bar-row">
+          <span>GUARDIA</span>
+          <div class="bar"><div id="guardFill" class="fill guard"></div></div>
+          <span id="guardText">LISTA</span>
+        </div>
+      </div>
+
+      <div class="stats-hud">
+        <div>Clase: <strong id="hudClass">-</strong></div>
+        <div>Fragmentos: <strong id="hudShards">0</strong></div>
+        <div>Frascos: <strong id="hudFlasks">3</strong></div>
+        <div>Sala: <strong id="hudRoom">1/3</strong></div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
+</html>
